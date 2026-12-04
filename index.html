@@ -389,7 +389,7 @@
         loader.setResourcePath("textures/");
 
         loader.load(
-          "source/model.dae",
+          "source/Szeged/model.dae",
           (collada) => {
             const daeRoot = collada.scene;
             const box = new THREE.Box3().setFromObject(daeRoot);
