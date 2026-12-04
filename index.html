@@ -289,11 +289,11 @@
       });
 
       // Daylight Lighting
-      const hemiLight = new THREE.HemisphereLight(0xffffff, 0x4b5563, 1.35);
+      const hemiLight = new THREE.HemisphereLight(0xffffff, 0x94a3b8, 2);
       scene.add(hemiLight);
 
       const dirLight = new THREE.DirectionalLight(0xfffbeb, 1.45);
-      dirLight.position.set(160, 280, 140);
+      dirLight.castShadow = false;
       scene.add(dirLight);
 
       // Base Reference Ground & Grid (kept slightly below Y = 0 so map roads sit cleanly on top)
@@ -476,7 +476,7 @@
             meshBox.getSize(size);
             const maxDim = Math.max(size.x, size.z, size.y, 1);
 
-            const targetSize = 750;
+            const targetSize = 280;
             const scaleFactor = targetSize / maxDim;
             daeRoot.scale.setScalar(scaleFactor);
 
